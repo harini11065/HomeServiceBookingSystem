@@ -1,0 +1,6 @@
+@HomeServiceBooking.API_HostAddress = http://localhost:5147
+
+GET {{HomeServiceBooking.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
